@@ -4,9 +4,11 @@
 
 Player controls movement adapted from [this tutorial](https://www.youtube.com/watch?v=5n_hmqHdijM&list=PLDd2kHwx1lyaH7z2anEuWpbTTHtktexF0) as well as [this script](https://docs.unity3d.com/ScriptReference/CharacterController.Move.html) provided by Unity
 
-
+Raycast object selection foundational code adapted from [this tutorial](https://www.youtube.com/watch?v=_yf5vzZ2sYE)
 
 
 
 
 ## Asset Attributions
+
+Selectable object outline shader is from [Quick Outline](https://assetstore.unity.com/packages/tools/particles-effects/quick-outline-115488)
