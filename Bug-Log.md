@@ -1,0 +1,1 @@
+* When carrying an object, looking too far down forces the player backwards. Making the object kinematic or disabling the mesh collider do not fix.
