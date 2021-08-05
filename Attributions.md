@@ -11,6 +11,6 @@ Raycast object selection foundational code adapted from [this tutorial](https://
 
 ## Asset Attributions
 
-Selectable object outline shader is from [Quick Outline](https://assetstore.unity.com/packages/tools/particles-effects/quick-outline-115488)
+Selectable object outline shader is from [Quick Outline](https://assetstore.unity.com/packages/tools/particles-effects/quick-outline-115488) (NOTE: Not in final build of game)
 
 Fruit & spice models from [Food Pack Mixed](https://assetstore.unity.com/packages/3d/props/food/food-pack-mixed-154349)
