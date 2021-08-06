@@ -17,6 +17,8 @@ Fruit & spice models from [Food Pack Mixed](https://assetstore.unity.com/package
 
 Roof tile texture from [Roof textures](https://assetstore.unity.com/packages/2d/textures-materials/roofing/roof-textures-5844)
 
+Floor texture from [Wooden Floor Materials](https://assetstore.unity.com/packages/2d/textures-materials/wood/wooden-floor-materials-150564)
+
 Support beam texture from [Plank Textures PBR](https://assetstore.unity.com/packages/2d/textures-materials/wood/plank-textures-pbr-72318)
 
 Doors & windows from [Doors and windows collection](https://assetstore.unity.com/packages/3d/props/doors-and-windows-collection-164074)
