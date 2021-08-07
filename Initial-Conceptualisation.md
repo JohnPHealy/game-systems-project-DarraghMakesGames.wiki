@@ -1,4 +1,4 @@
-The below is a summary of the results of my initial ideations around Meddyglyn and how I had planned for development. Many of these ideas have been implemented in the current build, while others have been scrapped or added to a longer roadmap.
+The below is a summary of the results of my initial ideations around Meddyglyn and how I had planned for development. Many of these ideas have been implemented in the current build, while others have been scrapped or added to a longer roadmap. Certain aspects (such as temperature control and sanitization) have been removed as playtesting & player surveys found them unfavourable.
 
 The primary proposed player interactions are as follows;
 
