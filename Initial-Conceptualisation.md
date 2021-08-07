@@ -1,3 +1,5 @@
+The below is a summary of the results of my initial ideations around Meddyglyn and how I had planned for development. Many of these ideas have been implemented in the current build, while others have been scrapped or added to a longer roadmap.
+
 The primary proposed player interactions are as follows;
 
 * **Brewing:** Choosing ingredients and their proportions. Managing their condition (eg, temperature, sanitisation, protection from light) to create the desired finished product.
