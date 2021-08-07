@@ -20,11 +20,11 @@ The CarryingManager script, when the Drop Object button (Q) is pressed, simply c
 
 These two systems can be combined in multiple ways, and this forms the backbone of my game's crafting and selling systems. For example - when the player interacts with a brewing vessel, the vessel checks the player's hand (CarriedObject). If the child of CarriedObject is an ingredient, it then adds the ingredient to itself. If the child of CarriedObject is a storage item (eg, bottle) it fills the bottle from itself.
 
-## Examples
+## Example
 
 - The player interacts with the Honey shop. It checks the player's hand, finds it empty, and adds Honey to the player (removing the gold cost)
 - The player interacts with the vessel. It checks the player's hand, finds the Honey, adds Honey's values to itself, and destroys the Honey
 - The player picks up a bottle, walks to the vessel, and interacts. The vessel finds the bottle object in the player's hand, and fills it. The amount of liquid in the vessel is reduced by the capacity of the bottle.
-- The player then walks the bottle to the sales counter. He interacts with the counter, which checks the player's hand. It then removes the bottle as a child of CarriedObject, moves it to itself, and sets it as a child of itself. The scripts for the sale of the bottle can then activate.
+- The player then walks the bottle to the sales counter. He interacts with the counter, which checks the player's hand. It then removes the bottle as a child of CarriedObject, moves it to itself, and sets it as a child of itself. The scripts for the sale of the bottle then activate.
 
 I have designed these systems to be as dynamic and scalable as possible. New interactable & carryable objects can be added ad infinium without changing the existing SelectionManager, PickupItem or CarryingManager scripts.
