@@ -22,3 +22,7 @@ Floor texture from [Wooden Floor Materials](https://assetstore.unity.com/package
 Support beam texture from [Plank Textures PBR](https://assetstore.unity.com/packages/2d/textures-materials/wood/plank-textures-pbr-72318)
 
 Doors & windows from [Doors and windows collection](https://assetstore.unity.com/packages/3d/props/doors-and-windows-collection-164074)
+
+Exterior buildings from [Free Medieval Structure Kit](https://assetstore.unity.com/packages/3d/environments/fantasy/free-medieval-structure-kit-141700)
+
+Exterior road texture from [Yughues Free Pavement Materials](https://assetstore.unity.com/packages/2d/textures-materials/roads/yughues-free-pavement-materials-12952)
