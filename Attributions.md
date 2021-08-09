@@ -6,6 +6,8 @@ Player controls movement adapted from [this tutorial](https://www.youtube.com/wa
 
 Raycast object selection foundational code adapted from [this tutorial](https://www.youtube.com/watch?v=_yf5vzZ2sYE)
 
+Countdown timer adapted from [this tutorial](https://gamedevbeginner.com/how-to-make-countdown-timer-in-unity-minutes-seconds/) from Game Dev Beginner
+
 
 
 
