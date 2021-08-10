@@ -36,3 +36,5 @@ Exterior buildings from [Free Medieval Structure Kit](https://assetstore.unity.c
 Exterior road texture from [Yughues Free Pavement Materials](https://assetstore.unity.com/packages/2d/textures-materials/roads/yughues-free-pavement-materials-12952)
 
 Misc props and assets from [Medieval Props Asset Pack](https://assetstore.unity.com/packages/3d/props/free-medieval-props-asset-pack-131420)
+
+Gold coins from [Gold Coins](https://assetstore.unity.com/packages/3d/props/gold-coins-1810)
