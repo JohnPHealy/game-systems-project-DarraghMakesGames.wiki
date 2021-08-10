@@ -4,6 +4,8 @@
 
 Player controls movement adapted from [this tutorial](https://www.youtube.com/watch?v=5n_hmqHdijM&list=PLDd2kHwx1lyaH7z2anEuWpbTTHtktexF0) as well as [this script](https://docs.unity3d.com/ScriptReference/CharacterController.Move.html) provided by Unity
 
+Player controls adapted from Games Systems [lecture tutorial](https://www.youtube.com/watch?v=QXkcvXQb_yo&list=PLaqyIrnM7VZezxpKn8PZQjHfKByo5izxs&index=33) on Third-Person Character Controller. Adapted to work in first-person with help from [this tutorial](https://www.youtube.com/watch?v=tXDgSGOEatk) from Practical Programming
+
 Raycast object selection foundational code adapted from [this tutorial](https://www.youtube.com/watch?v=_yf5vzZ2sYE)
 
 Countdown timer adapted from [this tutorial](https://gamedevbeginner.com/how-to-make-countdown-timer-in-unity-minutes-seconds/) from Game Dev Beginner
