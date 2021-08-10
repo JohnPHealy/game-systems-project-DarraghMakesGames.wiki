@@ -38,3 +38,5 @@ Exterior road texture from [Yughues Free Pavement Materials](https://assetstore.
 Misc props and assets from [Medieval Props Asset Pack](https://assetstore.unity.com/packages/3d/props/free-medieval-props-asset-pack-131420)
 
 Gold coins from [Gold Coins](https://assetstore.unity.com/packages/3d/props/gold-coins-1810)
+
+Bottles, barrels & stands from [Wine Shop](https://assetstore.unity.com/packages/3d/environments/wine-shop-128110)
