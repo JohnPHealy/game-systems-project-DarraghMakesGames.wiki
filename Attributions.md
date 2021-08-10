@@ -30,3 +30,5 @@ Doors & windows from [Doors and windows collection](https://assetstore.unity.com
 Exterior buildings from [Free Medieval Structure Kit](https://assetstore.unity.com/packages/3d/environments/fantasy/free-medieval-structure-kit-141700)
 
 Exterior road texture from [Yughues Free Pavement Materials](https://assetstore.unity.com/packages/2d/textures-materials/roads/yughues-free-pavement-materials-12952)
+
+Misc props and assets from [Medieval Props Asset Pack](https://assetstore.unity.com/packages/3d/props/free-medieval-props-asset-pack-131420)
