@@ -21,6 +21,8 @@ Fruit & spice models from [Food Pack Mixed](https://assetstore.unity.com/package
 
 Fruit models from [(Low Poly) Fruits Pack](https://assetstore.unity.com/packages/3d/props/food/low-poly-fruits-pack-123554)
 
+Brewing jug / vessel model from [RMH Jug 002](https://assetstore.unity.com/packages/3d/props/rmh-jug-002-87976)
+
 Roof tile texture from [Roof textures](https://assetstore.unity.com/packages/2d/textures-materials/roofing/roof-textures-5844)
 
 Floor texture from [Wooden Floor Materials](https://assetstore.unity.com/packages/2d/textures-materials/wood/wooden-floor-materials-150564)
