@@ -27,3 +27,7 @@ When selling to the market, the sales script takes the value per ml and multipli
 * If it contains an Unpopular Flavour, it multiplies the price by a factor of 0.5 (-50% value)
 
 If a batch contains both the preferred and unpopular flavour, they cancel out, resulting in a total 75% value. These multiplication amounts are subject to change based on more thorough playtesting.
+
+## Aging
+
+Like wine, mead improves with age. If the player allows a bottled / kegged batch to age, its value will slowly increase. When deciding whether or not to age a batch, the player must take into account changing market values. If a batch has currently unfavourable or neutral flavours, it may be the best option to age it - however, if the batch has a popular flavour, they may wish to sell before the market changes.
