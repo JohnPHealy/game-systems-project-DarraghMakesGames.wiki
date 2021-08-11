@@ -3,7 +3,10 @@ _**Meddyglyn**_ is a first-person brewing-crafting / simulation game. The visual
 ## Control Scheme
 
 WASD - Movement
+
 Mouse - Look
+
 E - Interact
+
 Q - Drop Item
 
