@@ -26,4 +26,4 @@ When selling to the market, the sales script takes the value per ml and multipli
 * If the batch contains a Preferred flavour, it multiplies the base price by a factor of 1.5 (+50% value)
 * If it contains an Unpopular Flavour, it multiplies the price by a factor of 0.5 (-50% value)
 
-Obviously, if a batch contains both the preferred and unpopular flavour, they cancel out. These multiplication amounts are subject to change based on more thorough playtesting.
+If a batch contains both the preferred and unpopular flavour, they cancel out, resulting in a total 75% value. These multiplication amounts are subject to change based on more thorough playtesting.
