@@ -8,5 +8,7 @@ Mouse - Look
 
 E - Interact
 
+R - Examine item
+
 Q - Drop Item
 
