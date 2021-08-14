@@ -46,3 +46,5 @@ Gold coins from [Gold Coins](https://assetstore.unity.com/packages/3d/props/gold
 Bottles, barrels & stands from [Wine Shop](https://assetstore.unity.com/packages/3d/environments/wine-shop-128110)
 
 Market ledger from [Grimoire Style Book](https://assetstore.unity.com/packages/3d/props/grimoire-style-book-3996)
+
+Trophies from [Trophies-Goblets](https://opengameart.org/content/trophies-goblets) on OpenGameArt
