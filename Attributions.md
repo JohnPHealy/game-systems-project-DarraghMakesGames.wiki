@@ -53,6 +53,8 @@ Merchant scale from [Scale (PBR)](https://assetstore.unity.com/packages/3d/chara
 
 Rugs from [Free Rug Pack](https://assetstore.unity.com/packages/3d/props/interior/free-rug-pack-118178)
 
+Trees from [Realistic Tree Pack Vol.1](https://assetstore.unity.com/packages/3d/vegetation/trees/realistic-tree-pack-vol-1-50418)
+
 ## Sound Attributions
 
 Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
