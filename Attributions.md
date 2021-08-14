@@ -51,8 +51,8 @@ Trophies from [Trophies-Goblets](https://opengameart.org/content/trophies-goblet
 
 ## Sound Attributions
 
-Main theme is River Flute by Kevin McLeod
+Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
 
-River Flute by Kevin MacLeod
-Link: https://incompetech.filmmusic.io/song/4713-river-flute
+Fantasy Ambience by Alexander Nakarada
+Link: https://filmmusic.io/song/4953-fantasy-ambience
 License: https://filmmusic.io/standard-license
