@@ -70,3 +70,5 @@ Filling keg sound [liquid-pour from freesound.org](https://freesound.org/people/
 Picking up coins sound [Pickup_Gold_02 from freesound.org](https://freesound.org/people/LittleRobotSoundFactory/sounds/270406/)
 
 Sound of item being placed [DESK-THUMP-4 from freesound.org](https://freesound.org/people/jordanthebamf/sounds/74764/)
+
+Emptying vessel to ground sound [Water, Pouring, A from freesound.org](https://freesound.org/people/InspectorJ/sounds/421184/)
