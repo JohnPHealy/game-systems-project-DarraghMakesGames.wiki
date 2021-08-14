@@ -51,6 +51,8 @@ Trophies from [Trophies-Goblets](https://opengameart.org/content/trophies-goblet
 
 Merchant scale from [Scale (PBR)](https://assetstore.unity.com/packages/3d/characters/scale-pbr-89253)
 
+Rugs from [Free Rug Pack](https://assetstore.unity.com/packages/3d/props/interior/free-rug-pack-118178)
+
 ## Sound Attributions
 
 Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
