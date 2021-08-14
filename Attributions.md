@@ -48,3 +48,11 @@ Bottles, barrels & stands from [Wine Shop](https://assetstore.unity.com/packages
 Market ledger from [Grimoire Style Book](https://assetstore.unity.com/packages/3d/props/grimoire-style-book-3996)
 
 Trophies from [Trophies-Goblets](https://opengameart.org/content/trophies-goblets) on OpenGameArt
+
+## Sound Attributions
+
+Main theme is River Flute by Kevin McLeod
+
+River Flute by Kevin MacLeod
+Link: https://incompetech.filmmusic.io/song/4713-river-flute
+License: https://filmmusic.io/standard-license
