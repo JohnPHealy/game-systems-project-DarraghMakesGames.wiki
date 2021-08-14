@@ -12,3 +12,5 @@ R - Examine item
 
 Q - Drop Item
 
+P / Escape - Pause / Unpause
+
