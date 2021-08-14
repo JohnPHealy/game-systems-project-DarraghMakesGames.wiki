@@ -26,3 +26,12 @@ When the Examine() method is called on this script;
 ### ExamineUIUpdate.cs
 
 Once ExamineItem has passed a reference to the item being examined, this script retrieves the string information from the examined item and updates the text component of the appropriate gameobjects on the panel. 
+
+
+## UI / UX
+
+When designing my UI, I wanted it to be thematic (around the theme of honey, bees, hexagons) but also fairly minimal. It's important that the player be able to see how much gold they have at all times. Otherwise, the UI is dynamic. When the player looks at an object that is interactable, a prompt appears telling them what will happen if they interact, and what the object is. The examine UI as detailed above is more involved, and is in a popup window.
+
+The below is my initial sketch design for my UI.
+
+![UI Concept design sketch](https://i.imgur.com/11Sq9HX.png)
