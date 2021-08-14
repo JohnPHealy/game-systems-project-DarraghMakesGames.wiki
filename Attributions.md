@@ -8,7 +8,7 @@ Original player controls adapted from Games Systems [lecture tutorial](https://w
 
 I opted to switch to Unity's own FPS controller as it is modular, already tested and popular, and movement is not very important for this game - other than it should feel good and smooth. The original movement system is still in the project, just currently inactive.
 
-
+### Other Code Attributions
 
 Raycast object selection foundational code adapted from [this tutorial](https://www.youtube.com/watch?v=_yf5vzZ2sYE)
 
@@ -44,3 +44,5 @@ Misc props and assets from [Medieval Props Asset Pack](https://assetstore.unity.
 Gold coins from [Gold Coins](https://assetstore.unity.com/packages/3d/props/gold-coins-1810)
 
 Bottles, barrels & stands from [Wine Shop](https://assetstore.unity.com/packages/3d/environments/wine-shop-128110)
+
+Market ledger from [Grimoire Style Book](https://assetstore.unity.com/packages/3d/props/grimoire-style-book-3996)
