@@ -49,6 +49,8 @@ Market ledger from [Grimoire Style Book](https://assetstore.unity.com/packages/3
 
 Trophies from [Trophies-Goblets](https://opengameart.org/content/trophies-goblets) on OpenGameArt
 
+Merchant scale from [Scale (PBR)](https://assetstore.unity.com/packages/3d/characters/scale-pbr-89253)
+
 ## Sound Attributions
 
 Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
