@@ -62,3 +62,5 @@ Water swirl sound (when adding ingredients to vessel) [Water Swirl Small from fr
 Filling bottle sound [Liquid Fill Glass from freesound.org](https://freesound.org/people/junkfood2121/sounds/206016/)
 
 Filling keg sound [liquid-pour from freesound.org](https://freesound.org/people/shakala1/sounds/116396/)
+
+Picking up coins sound [Pickup_Gold_02 from freesound.org](https://freesound.org/people/LittleRobotSoundFactory/sounds/270406/)
