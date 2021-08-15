@@ -4,6 +4,8 @@ When a player encounters an item they're unfamiliar with, they simply look at it
 
 When examining ingredients, the player is told what flavours they add to mead. When examining a brewing vessel or storage (bottle / keg) it shows the flavours & strength of the brew inside.
 
+I've also written (what I think are) fun descriptions on every examinable item, just to keep it fun and light-hearted.
+
 ## Technical Implementation - ExamineObject.cs
 
 The examination system uses the carrying and selection systems detailed in [Interaction & Object Carrying](https://github.com/JohnPHealy/game-systems-project-DarraghMakesGames/wiki/Interaction-&-Object-Carrying). Using the Input System, when the player presses R (Examine key), the "Examine" method is called.
