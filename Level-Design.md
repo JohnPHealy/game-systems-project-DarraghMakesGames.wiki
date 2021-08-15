@@ -8,8 +8,11 @@ The purpose of separating the level into 2 floors is twofold. The first is simpl
 
 A large arched window on the upper floor allows natural light to illuminate the brewing area and giving a sense of openness and space. This is crucial to avoid the player feeling closed-in or claustrophobic, as the entirety of this build of the game takes place indoors.
 
+Level design concept sketch:
 ![Level design concept sketch](https://i.imgur.com/ZN22fm5.png)
 
+Miro moodboard for inspiration:
+![Miro moodboard for inspiration](https://i.imgur.com/JSE5eCT.jpg)
 
 ## Implementation
 
