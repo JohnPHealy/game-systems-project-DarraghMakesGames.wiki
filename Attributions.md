@@ -78,3 +78,5 @@ Sound of item being placed [DESK-THUMP-4 from freesound.org](https://freesound.o
 Emptying vessel to ground sound [Water, Pouring, A from freesound.org](https://freesound.org/people/InspectorJ/sounds/421184/)
 
 Fermentation starts sound [Bubbles Gentle With Fizz from freesound.org](https://freesound.org/people/murraysortz/sounds/192495/)
+
+Fermentation bubble sound [Bubbles_Single1 from freesound.org](https://freesound.org/people/BMacZero/sounds/96124/)
