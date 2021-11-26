@@ -55,6 +55,8 @@ Rugs from [Free Rug Pack](https://assetstore.unity.com/packages/3d/props/interio
 
 Trees from [Realistic Tree Pack Vol.1](https://assetstore.unity.com/packages/3d/vegetation/trees/realistic-tree-pack-vol-1-50418)
 
+Trophy material from [Yughues Free PBR Metal Plates](https://assetstore.unity.com/packages/2d/textures-materials/metals/yughues-free-pbr-metal-plates-35362)
+
 ## Sound Attributions
 
 Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
