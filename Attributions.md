@@ -76,3 +76,5 @@ Picking up coins sound [Pickup_Gold_02 from freesound.org](https://freesound.org
 Sound of item being placed [DESK-THUMP-4 from freesound.org](https://freesound.org/people/jordanthebamf/sounds/74764/)
 
 Emptying vessel to ground sound [Water, Pouring, A from freesound.org](https://freesound.org/people/InspectorJ/sounds/421184/)
+
+Fermentation starts sound [Bubbles Gentle With Fizz from freesound.org](https://freesound.org/people/murraysortz/sounds/192495/)
