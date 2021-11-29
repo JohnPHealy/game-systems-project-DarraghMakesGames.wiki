@@ -57,6 +57,8 @@ Trees from [Realistic Tree Pack Vol.1](https://assetstore.unity.com/packages/3d/
 
 Trophy material from [Yughues Free PBR Metal Plates](https://assetstore.unity.com/packages/2d/textures-materials/metals/yughues-free-pbr-metal-plates-35362)
 
+Scroll trophy item from [Old Scroll](https://assetstore.unity.com/packages/3d/props/old-scroll-33919)
+
 ## Sound Attributions
 
 Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
