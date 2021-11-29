@@ -59,6 +59,8 @@ Trophy material from [Yughues Free PBR Metal Plates](https://assetstore.unity.co
 
 Scroll trophy item from [Old Scroll](https://assetstore.unity.com/packages/3d/props/old-scroll-33919)
 
+Pestle & mortar trophy from [Free alchemy and magic pack](https://assetstore.unity.com/packages/3d/props/interior/free-alchemy-and-magic-pack-142991)
+
 ## Sound Attributions
 
 Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
