@@ -61,6 +61,8 @@ Scroll trophy item from [Old Scroll](https://assetstore.unity.com/packages/3d/pr
 
 Pestle & mortar trophy from [Free alchemy and magic pack](https://assetstore.unity.com/packages/3d/props/interior/free-alchemy-and-magic-pack-142991)
 
+Dagger trophy from [Steel Dagger PBR](https://assetstore.unity.com/packages/3d/props/weapons/steel-dagger-pbr-86188)
+
 ## Sound Attributions
 
 Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
