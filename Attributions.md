@@ -65,6 +65,8 @@ Dagger trophy from [Steel Dagger PBR](https://assetstore.unity.com/packages/3d/p
 
 Tome trophy from [Druid Tome](https://assetstore.unity.com/packages/3d/props/druid-tome-107953)
 
+Dragon trophy from [Golden Dragon Statue](https://assetstore.unity.com/packages/3d/props/interior/golden-dragon-statue-63132)
+
 ## Sound Attributions
 
 Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
