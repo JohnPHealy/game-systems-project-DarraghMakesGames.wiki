@@ -63,6 +63,8 @@ Pestle & mortar trophy from [Free alchemy and magic pack](https://assetstore.uni
 
 Dagger trophy from [Steel Dagger PBR](https://assetstore.unity.com/packages/3d/props/weapons/steel-dagger-pbr-86188)
 
+Tome trophy from [Druid Tome](https://assetstore.unity.com/packages/3d/props/druid-tome-107953)
+
 ## Sound Attributions
 
 Fantasy Ambiance [by Alexander Nakarada](https://filmmusic.io/song/4953-fantasy-ambience)
