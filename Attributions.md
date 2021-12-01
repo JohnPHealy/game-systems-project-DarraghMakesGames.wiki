@@ -92,3 +92,11 @@ Fermentation starts sound [Bubbles Gentle With Fizz from freesound.org](https://
 Fermentation bubble sound [Bubbles_Single1 from freesound.org](https://freesound.org/people/BMacZero/sounds/96124/)
 
 Contract writing sound [scribbes from freesound.org](https://freesound.org/people/TiesWijnen/sounds/341738/)
+
+Contract success sound [Success from freesound.org](https://freesound.org/people/Sjonas88/sounds/538554/)
+
+Contract failure sound [Tuba Stab 4 from freesound.org](https://freesound.org/people/nomiqbomi/sounds/578390/)
+
+Game success sound [Short Bass Fanfare 2 from freesound.org](https://freesound.org/people/_MC5_/sounds/524848/)
+
+Game failure sound [Fail Sound Effect - Acoustic Guitar from freesound.org](https://freesound.org/people/florianreichelt/sounds/412427/)
